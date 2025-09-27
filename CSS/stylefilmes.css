@@ -1,0 +1,92 @@
+body {
+    margin-top: 30px;
+    background-image: url(../Imagens/fundotv.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Todas as capas começam escondidas */
+
+
+/* Estilo simples para os botões */
+
+
+#capas button {
+    padding: 4px 4px 4px;
+    background-color: #1e007900;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#meuIframe {
+    position: fixed;
+    left: 63.2%;
+    width: 33vw;
+    height: 40vh;
+}
+
+#capas {
+    display: grid;
+    grid-template-columns: repeat(3, 19.5vw); /* largura igual à da imagem */
+    column-gap: 15px; 
+    row-gap: 10px;    
+    justify-content: left; 
+}
+
+#capas img {
+    width: 19.5vw;   
+    height: 20vh;
+    display: block; 
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-left: 10px;
+}
+
+#capas img:hover {
+  transform: scale(1.05);
+}
+
+.sinopse {
+    position: fixed;      
+    left: 63.2%;          
+    top: 46vh;           
+    font-size: 16.5px;
+    line-height: 25px;
+    color: white;
+    text-align: justify;
+    background: rgba(0,0,0,0.6); 
+    padding: 10px;
+    border-radius: 8px;
+    width: 32vw;
+    overflow: auto;       
+    max-height: 350px;    
+    display: none;
+}
+
+.titulo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f5c518;
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.icones {
+    width: 20px;   
+    height: 20px;  
+    vertical-align: middle; 
+}
+
+#capas a.capas {
+  display: none;
+}
+
+/* Só aparece quem tiver a classe "mostrar" */
+#capas a.capas.mostrar {
+  display: inline-block; /* assim mantém o grid funcionando */
+}

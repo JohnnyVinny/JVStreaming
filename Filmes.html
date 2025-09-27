@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="CSS/stylefilmes.css">
+    <link rel="stylesheet" href="CSS/responsivo1.css">
+    <script src="JS/iframe.js"></script>
+    <script src="JS/sinoppise.js"></script>
+    <title> JV Filmes </title>
+</head>
+<body>
+    
+    <iframe 
+    id="meuIframe"
+    style="border:1px solid #fffbfb;"
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" 
+    allowfullscreen>
+    </iframe>
+
+    <div id="filmes">
+
+    <div id="capas">
+
+        <button onclick="mostrarCapas('wick')"> <img src="Imagens/Coleçaõ/Coleção john wick.jpg" alt=""> </a> </button>
+        <button onclick="mostrarCapas('fast')"> <img src="Imagens/Coleçaõ/coleção velozes e furiosos.jpg" alt=""> </a> </button>
+        <button onclick="mostrarCapas('hp')"> <img src="Imagens/Coleçaõ/coleção harry potter.jpg" alt=""> </a> </button>
+        <button onclick="mostrarCapas('hsm')"> <img src="Imagens/Coleçaõ/coleção high school musical.jpg" alt=""> </a> </button> 
+
+        <a href="javascript:void(0)" class="capas wick" onclick="abrirVideo('johnwick', 'johnwick')"> <img src="Imagens/Filmes/John Wick 1.jpeg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas wick" onclick="abrirVideo('johnwick2', 'johnwick2')"> <img src="Imagens/Filmes/John Wick 2.jpeg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas wick" onclick="abrirVideo('johnwick3', 'johnwick3')"> <img src="Imagens/Filmes/John Wick 3.jpeg" alt=""> </a>
+
+        <a href="javascript:void(0)" class="capas wick" onclick="abrirVideo('bailarina', 'bailarina')"> <img src="Imagens/Filmes/Bailarina.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas wick" onclick="abrirVideo('johnwick4', 'johnwick4')"> <img src="Imagens/Filmes/John Wick 4.jpeg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast1', 'fast1')"> <img src="Imagens/Filmes/Fast and Furious 1.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast2', 'fast2')"> <img src="Imagens/Filmes/Fast and Furious 2.jpg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast3', 'fast3')"> <img src="Imagens/Filmes/Fast and Furious 3.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast4', 'fast4')"> <img src="Imagens/Filmes/Fast and Furious 4.jpg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast5', 'fast5')"> <img src="Imagens/Filmes/Fast and Furious 5.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast6', 'fast6')"> <img src="Imagens/Filmes/Fast and Furious 6.jpg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast7', 'fast7')"> <img src="Imagens/Filmes/Fast and Furious 7.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast8', 'fast8')"> <img src="Imagens/Filmes/Fast and Furious 8.jpg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast9', 'fast9')"> <img src="Imagens/Filmes/Fast and Furious 9.jpg" alt=""> </a>
+       
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('fast10', 'fast10')"> <img src="Imagens/Filmes/Fast and Furious 10.jpg" alt=""> </a> 
+        
+        <a href="javascript:void(0)" class="capas fast" onclick="abrirVideo('hobbs', 'hobbs')"> <img src="Imagens/Filmes/Fast and Furious Hobbs & Shaw.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP1', 'HP1')"> <img src="Imagens/Filmes/HP1.jpg" alt=""> </a>
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP2', 'HP2')"> <img src="Imagens/Filmes/HP2.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP3', 'HP3')"> <img src="Imagens/Filmes/HP3.jpg" alt=""> </a>
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP4', 'HP4')"> <img src="Imagens/Filmes/HP4.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP5', 'HP5')"> <img src="Imagens/Filmes/HP5.jpg" alt=""> </a>
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP6', 'HP6')"> <img src="Imagens/Filmes/HP6.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP7', 'HP7')"> <img src="Imagens/Filmes/HP7.jpg" alt=""> </a>
+
+        <a href="javascript:void(0)" class="capas hp" onclick="abrirVideo('HP71', 'HP71')"> <img src="Imagens/Filmes/HP7pt2.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hsm" onclick="abrirVideo('HSM1', 'HSM1')"> <img src="Imagens/Filmes/HSM1.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hsm" onclick="abrirVideo('HSM2', 'HSM2')"> <img src="Imagens/Filmes/HSM2.jpg" alt=""> </a> 
+
+        <a href="javascript:void(0)" class="capas hsm" onclick="abrirVideo('HSM3', 'HSM3')"> <img src="Imagens/Filmes/HSM3.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" onclick="abrirVideo('f1', 'f1')"> <img src="Imagens/Filmes/F1.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" onclick="abrirVideo('GP', 'GP')"> <img src="Imagens/Filmes/GT.jpg" alt=""> </a>
+        
+        <a href="javascript:void(0)" onclick="abrirVideo('LB', 'LB')"> <img src="Imagens/Filmes/LB.jpg" alt=""> </a>
+
+        <a href="javascript:void(0)" onclick="abrirVideo('', '')">  </a> 
+
+    </div>
+
+    </div>
+
+    <div id="sinopse">
+
+        <div id="johnwick" class="sinopse"> <span class="titulo"> John Wick 1 - De Volta ao Jogo - 2014 </span>
+         &nbsp;John Wick (Keanu Reeves) é um ex-assassino de aluguel que vive recluso após a morte de sua esposa. 
+        Seu único consolo é uma cadelinha, presente deixado por ela. Mas quando um grupo de mafiosos russos 
+        invade sua casa, rouba seu carro e mata o animal, John retorna à ativa. Movido pela fúria, 
+        ele parte em uma violenta jornada de vingança que o coloca novamente frente a frente com o submundo do crime que jurou deixar para trás. 
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2014 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / Thriller <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Chad Stahelski (co-dirigido por David Leitch, não creditado)<br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Keanu Reeves, Michael Nyqvist, Alfie Allen, Willem Dafoe, Adrianne Palicki, Ian McShane <br/> 
+        </div>
+        
+        <div id="johnwick2" class="sinopse"> <span class="titulo"> John Wick 2 - Um Novo Dia para Matar - 2017 </span>
+        &nbsp;&nbsp;John Wick, interpretado por Keanu Reeves, retorna para um novo dia de lutas e assassinatos. 
+        Após um breve período de aposentadoria, ele é forçado a retornar ao mundo do crime quando Santino D'Antonio, 
+        um antigo parceiro de tramas, aparece e cobra uma dívida. A missão de Santino é eliminar Gianna D'Antonio, 
+        a irmã de Santino D'Antonio, para que Santino possa assumir seu lugar na Alta Cúpula, uma poderosa organização criminosa. 
+        John, que não pode recusar a promissória, embarca em uma missão que o leva a Roma, onde enfrenta uma nova série de desafios e perigos.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2017 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / Thriller <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Chad Stahelski <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Keanu Reeves, Riccardo Scamarcio, Ian McShane, Ruby Rose, Common, Laurence Fishburne <br/> 
+        </div>
+
+        <div id="johnwick3" class="sinopse"> <span class="titulo"> John Wick 3 - Parabellum - 2019 </span>
+        &nbsp;&nbsp;Após matar um membro da alta sociedade do crime em Nova York, John Wick se torna alvo de todos os assassinos do submundo. 
+        Com uma recompensa milionária por sua cabeça, ele precisa lutar para sobreviver enquanto foge de caçadores implacáveis e 
+        enfrenta inimigos poderosos. Cada passo coloca John diante de escolhas extremas, mostrando até onde ele está disposto a ir para continuar vivo.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2019 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / Thriller <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Chad Stahelski <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Keanu Reeves, Halle Berry, Ian McShane, Laurence Fishburne, Mark Dacascos, Asia Kate Dillon <br/> 
+        </div>
+
+        <div id="johnwick4" class="sinopse"> <span class="titulo"> John Wick 4 - Baba Yaga - 2023 </span>
+        &nbsp;&nbsp;No quarto filme da franquia, John Wick (interpretado por Keanu Reeves) descobre um caminho para derrotar a Alta Cúpula, 
+        a autoridade suprema no submundo do crime. No entanto, antes de conquistar sua liberdade, ele deve enfrentar um novo inimigo, 
+        o Marquês de Gramont (interpretado por Bill Skarsgård), que possui poderosas alianças ao redor do mundo e representa a maior ameaça que John já enfrentou.
+        A trama se desenrola em várias cidades, incluindo Nova York, Berlim, Paris e Osaka, onde John Wick se vê em uma batalha contra adversários mortais, 
+        incluindo Shimazu (Hiroyuki Sanada) e Killa (Scott Adkins). Ao longo do caminho, ele conta com a ajuda de antigos aliados, como Caine (Donnie Yen) e Bowery King (Laurence Fishburne), 
+        enquanto a recompensa por sua cabeça aumenta, tornando sua luta ainda mais desafiadora.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2023 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / Thriller <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Chad Stahelski <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Keanu Reeves, Donnie Yen, Bill Skarsgård, Ian McShane, Laurence Fishburne, Hiroyuki Sanada, Shamier Anderson, Scott Adkins <br/> 
+        </div>
+
+         <div id="bailarina" class="sinopse"> <span class="titulo"> Bailarina: Do Universo De John Wick - 2025 </span>
+        &nbsp;&nbsp;Bailarina: Do Universo De John Wick é um filme de ação e suspense neo-noir, 
+        dirigido por Len Wiseman e faz parte do universo expandido de John Wick. 
+        A trama segue uma assassina habilidosa, interpretada por Ana de Armas, 
+        que foi treinada nas tradições da organização Ruska Roma. 
+        Ela busca vingança contra aqueles que assassinaram sua família. 
+        O filme se passa entre os eventos de John Wick: Capítulo 3 – Parabellum e John Wick: Capítulo 4, 
+        expandindo o conceito introduzido no terceiro filme da franquia.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2025 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / Thriller <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Len Wiseman <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Ana de Armas, Anjelica Huston, Ian McShane, Keanu Reeves, Norman Reedus <br/> 
+        </div>
+
+         <div id="f1" class="sinopse"> <span class="titulo"> F1: O Filme - 2025 </span>
+        No filme "F1", Sonny Hayes, interpretado por Brad Pitt, é um ex-piloto de Fórmula 1 que, 
+        após um grave acidente nos anos 1990, decide se afastar das pistas. Trinta anos depois, 
+        ele é convencido a retornar ao esporte para ajudar a equipe ApexGP a alcançar o sucesso. 
+        Ao lado do jovem novato Joshua Pearce, interpretado por Damson Idris, 
+        Sonny enfrenta não apenas os desafios nas corridas, mas também os fantasmas de seu passado.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2025 <br/>
+        <img class="icones" src="Imagens/Icones/drama.png" alt="Icone de gênero do filme."> Gênero: Drama / Esporte <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Joseph Kosinski <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Brad Pitt, Damson Idris, Javier Bardem, Kerry Condon <br/> 
+        </div>
+
+        <div id="fast1" class="sinopse"> <span class="titulo"> Velozes e Furiosos - 2001 </span>
+         &nbsp; Dominic Toretto (Vin Diesel) é o líder de uma equipe de corredores de rua em Los Angeles, 
+         famosa por suas impressionantes habilidades ao volante e por roubos ousados de caminhões em movimento. 
+         Ele vive no limite, entre a paixão pelas corridas ilegais e a lealdade à sua família e amigos.
+
+        O policial Brian O’Conner (Paul Walker) é designado para se infiltrar nesse mundo, 
+         fingindo ser apenas mais um piloto em busca de adrenalina. Seu objetivo é descobrir quem está por trás 
+         dos assaltos que vêm desafiando as autoridades. Porém, à medida que se aproxima de Dominic e se envolve com sua irmã, 
+         Mia (Jordana Brewster), Brian passa a questionar sua missão e a sentir o peso do dilema entre cumprir a lei ou proteger 
+         aqueles que conquistaram sua confiança.
+
+         O filme mistura ação, velocidade e emoção, marcando o início da famosa franquia de corridas, família e muita adrenalina.
+         <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2001 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Rob Cohen <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Paul Walker, Vin Diesel, Michelle Rodriguez, Jordana Brewster, Rick Yune, Chad Lindberg, Johnny Strong, Ted Levine <br/> 
+        </div>
+
+        <div id="fast2" class="sinopse"> <span class="titulo"> +Velozes +Furiosos - 2003 </span>
+        &nbsp;&nbsp; Após perder seu posto na polícia, Brian O’Conner (Paul Walker) tenta recomeçar a vida em Miami, mas acaba sendo recrutado 
+        pelo FBI para se infiltrar no esquema de um perigoso traficante. Para cumprir a missão, ele se une a Roman Pearce (Tyrese Gibson), 
+        um amigo de infância com quem tem contas a acertar. Entre corridas ilegais e perseguições eletrizantes, a dupla precisa provar sua 
+        lealdade e usar suas habilidades ao volante para sobreviver e conquistar a liberdade.<br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2003 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / aventura / suspense <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: John Singleton <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Paul Walker, Tyrese Gibson, Eva Mendes, Cole Hauser, Chris “Ludacris” Bridges, James Remar <br/> 
+        </div>
+
+        <div id="fast3" class="sinopse"> <span class="titulo"> Velozes e Furiosos: Desafio em Tóquio - 2006 </span>
+        &nbsp; Sean Boswell (Lucas Black), um jovem apaixonado por velocidade, se envolve em corridas ilegais nos Estados Unidos e acaba sendo 
+        enviado para morar com o pai em Tóquio, no Japão, para evitar problemas com a lei. Lá, ele descobre um novo estilo de competição: o drift, 
+        que exige habilidade, precisão e controle. Ao se aproximar de Han (Sung Kang), Sean mergulha no submundo das corridas japonesas e precisa 
+        enfrentar DK, o líder local e sobrinho de um poderoso mafioso. Entre disputas perigosas e desafios pessoais, Sean encontra seu lugar no mundo 
+        das corridas de rua.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2006 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / corrida <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Justin Lin <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Lucas Black, Bow Wow, Nathalie Kelley, Sung Kang, Brian Tee <br/> 
+        </div>
+
+        <div id="fast4" class="sinopse"> <span class="titulo"> Velozes e Furiosos 4 - 2009 </span>
+        &nbsp;&nbsp; Após anos foragido, Dominic Toretto (Vin Diesel) retorna aos Estados Unidos em busca de vingança pela morte de Letty (Michelle Rodriguez). 
+        Enquanto isso, o ex-policial Brian O’Conner (Paul Walker) está trabalhando para o FBI na investigação de um poderoso traficante que recruta pilotos para 
+        transportar drogas pela fronteira. O destino coloca os dois novamente frente a frente, forçando antigos rivais a se unirem. Entre corridas intensas, 
+        perseguições arriscadas e revelações pessoais, Dom e Brian precisam confiar um no outro para derrubar o inimigo comum e acertar contas com o passado.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2009 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Justin Lin <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Paul Walker, Michelle Rodriguez, Jordana Brewster, John Ortiz, Laz Alonso <br/> 
+        </div>
+
+        <div id="fast5" class="sinopse"> <span class="titulo"> Velozes e Furiosos 5: Operação Rio - 2011 </span>
+        &nbsp; Após ajudar Dominic Toretto (Vin Diesel) a escapar da prisão, Brian O’Conner (Paul Walker) e Mia (Jordana Brewster) 
+        fogem para o Rio de Janeiro. Lá, eles reúnem uma equipe de corredores e especialistas para executar um grande assalto contra 
+        Hernan Reyes, um poderoso chefe do crime que controla a cidade. Enquanto planejam o golpe, precisam lidar com a perseguição 
+        implacável do agente Luke Hobbs (Dwayne Johnson), determinado a capturá-los. Entre ação explosiva, 
+        trabalho em equipe e laços de família, o grupo transforma o impossível em realidade.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2011 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / crime / aventura <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Justin Lin <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Paul Walker, Jordana Brewster, Tyrese Gibson, Ludacris, Sung Kang, Dwayne Johnson, Gal Gadot <br/> 
+        </div>
+
+        <div id="fast6" class="sinopse"> <span class="titulo"> Velozes e Furiosos 6 - 2013 </span>
+        &nbsp;&nbsp; Vivendo agora como fugitivos após o golpe no Rio, Dom (Vin Diesel), Brian (Paul Walker) e sua equipe desfrutam de uma 
+        vida de luxo, mas sem poder voltar para casa. Isso muda quando o agente Luke Hobbs (Dwayne Johnson) oferece perdão completo em troca 
+        de ajuda para capturar Owen Shaw, um ex-militar que lidera uma perigosa organização criminosa internacional. A caçada se torna ainda 
+        mais pessoal quando descobrem que Letty (Michelle Rodriguez), antes dada como morta, está viva e trabalhando ao lado de Shaw. 
+        Entre corridas, explosões e confrontos globais, a família se une novamente para enfrentar sua missão mais arriscada.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2013 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Justin Lin <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Paul Walker, Dwayne Johnson, Michelle Rodriguez, Jordana Brewster, Tyrese Gibson, Ludacris, Sung Kang, Luke Evans, Gina Carano <br/> 
+        </div>
+
+        <div id="fast7" class="sinopse"> <span class="titulo"> Velozes e Furiosos 7 - 2015 </span>
+        &nbsp; Depois de derrotar Owen Shaw, Dom (Vin Diesel), Brian (Paul Walker) e sua equipe acreditam que finalmente podem viver em paz. 
+        No entanto, surge uma nova ameaça: Deckard Shaw (Jason Statham), irmão de Owen, disposto a vingar a família a qualquer custo. 
+        Enquanto são caçados, eles recebem a proposta de um agente do governo (Kurt Russell) para recuperar um poderoso programa de 
+        vigilância chamado "Olho de Deus". Em troca, terão os recursos necessários para enfrentar Shaw. Entre missões explosivas 
+        ao redor do mundo, perseguições insanas e batalhas pessoais, a equipe precisa se manter unida para sobreviver — e preservar o
+        que mais valorizam: a família.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2015 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: James Wan <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Paul Walker, Dwayne Johnson, Michelle Rodriguez, Tyrese Gibson, Ludacris, Jordana Brewster, Jason Statham, Kurt Russell <br/> 
+        </div>
+
+        <div id="fast8" class="sinopse"> <span class="titulo"> Velozes e Furiosos 8 - 2017 </span>
+        &nbsp;&nbsp; Após finalmente viver em paz com Letty (Michelle Rodriguez), Dominic Toretto (Vin Diesel) é inesperadamente atraído de 
+        volta ao crime quando a misteriosa ciberterrorista Cipher (Charlize Theron) o chantageia e o obriga a trair sua própria equipe. 
+        Surpresos com a traição de Dom, Letty, Roman, Tej e Ramsey se unem ao agente Hobbs (Dwayne Johnson) e até mesmo o 
+        Deckard Shaw (Jason Statham) para detê-lo e enfrentar a nova ameaça global. Em meio a perseguições épicas, 
+        conflitos de confiança e revelações chocantes, a família é testada como nunca antes.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2017 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: F. Gary Gray <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Dwayne Johnson, Jason Statham, Michelle Rodriguez, Tyrese Gibson, Ludacris, Charlize Theron, Kurt Russell, Nathalie Emmanuel, Scott Eastwood <br/> 
+        </div>
+
+        <div id="fast9" class="sinopse"> <span class="titulo"> Velozes e Furiosos 9 - 2021 </span>
+        &nbsp; Dom Toretto (Vin Diesel) leva uma vida tranquila com Letty (Michelle Rodriguez) e seu filho Brian, mas é forçado a enfrentar 
+        seu passado quando Jakob (John Cena), seu irmão afastado, surge como uma ameaça mortal aliado à vilã Cipher (Charlize Theron). 
+        Enquanto enfrentam tecnologias avançadas e missões explosivas pelo mundo, Dom e sua equipe precisam superar conflitos pessoais e 
+        reforçar os laços de família para impedir que planos devastadores sejam concretizados. Entre corridas, perseguições e ação sem limites, 
+        a lealdade e a união da família Toretto são levadas ao extremo.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2021 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / aventura <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Justin Lin <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Michelle Rodriguez, Tyrese Gibson, Ludacris, John Cena, Nathalie Emmanuel, Jordana Brewster, Sung Kang, Helen Mirren, Kurt Russell <br/> 
+        </div>
+
+        <div id="fast10" class="sinopse"> <span class="titulo">  Velozes e Furiosos 10 - 2023</span>
+        &nbsp;&nbsp; No décimo filme da franquia, a família de Dominic Toretto (Vin Diesel) leva uma vida tranquila até que uma nova ameaça 
+        surge das profundezas de seu passado. O vilão Dante (Jason Momoa), que testemunhou a queda do império de seu pai em "Velozes e Furiosos 5", 
+        busca vingança contra Dom e sua equipe. Ele planeja destruir tudo que Toretto conquistou ao longo de sua vida, colocando em risco não 
+        apenas a vida de Dom, mas também a de sua família, incluindo seu filho de 8 anos.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2023 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / aventura <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Louis Leterrier <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Vin Diesel, Michelle Rodriguez, Jason Statham, Jordana Brewster, John Cena, Brie Larson, Jason Momoa, Helen Mirren <br/> 
+        </div>
+
+        <div id="hobbs" class="sinopse"> <span class="titulo"> Velozes & Furiosos: Hobbs & Shaw - 2019 </span>
+            &nbsp; O agente Luke Hobbs (Dwayne Johnson) e o ex-criminoso Deckard Shaw (Jason Statham) formam uma dupla improvável quando são 
+        forçados a unir forças para enfrentar uma nova ameaça global: Brixton (Idris Elba), um terrorista geneticamente aprimorado com 
+        acesso a uma arma biológica capaz de dizimar milhões. Entre perseguições insanas, explosões e confrontos épicos, Hobbs e Shaw 
+        precisam superar suas diferenças, aprender a confiar um no outro e impedir que o plano de Brixton cause uma catástrofe mundial. 
+        Entre ação e humor, o filme explora a rivalidade e a parceria desses dois personagens icônicos da franquia.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2019 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero: Ação / comédia / aventura <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: David Leitch <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Dwayne Johnson, Jason Statham, Idris Elba, Vanessa Kirby, Helen Mirren, Cliff Curtis <br/> 
+        </div>
+
+        <div id="GP" class="sinopse"> <span class="titulo"> Gran Turismo - 2023 </span>
+        &nbsp;&nbsp; O longa é inspirado em uma história real. A trama acompanha Jann Mardenborough, um jovem gamer britânico apaixonado 
+        pela franquia de jogos Gran Turismo. Ele participa de uma competição oficial da Nissan, que busca transformar jogadores em 
+        pilotos profissionais. Contra todas as expectativas, Jann passa pelas etapas de seleção e treinamento, enfrentando desafios, 
+        riscos e preconceitos no mundo das corridas.
+
+        Com o apoio de seu mentor e treinador, ele precisa provar que não é apenas um jogador de videogame, mas que tem talento e 
+        determinação suficientes para competir com pilotos experientes nas pistas reais. 
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone de ano de lançamento"> Ano: 2023 <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de genero do filme"> Gênero: Ação / Drama / Esporte <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de direção de filme"> Direção: Neill Blomkamp <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Archie Madekwe, David Harbour, Orlando Bloom, Darren Barnet, Geri Halliwell Horner, Djimon Hounsou, Takehiro Hira, Emelia Hartford, Josha Stradowski <br/> 
+        </div>
+
+        <div id="HSM1" class="sinopse"> <span class="titulo"> High School Musical  2006 </span>
+        &nbsp;&nbsp; High School Musical conta a história de Troy Bolton, o popular capitão do time de basquete da escola, 
+        e Gabriella Montez, uma estudante tímida e brilhante em matemática. Os dois se conhecem por acaso durante as férias 
+        de inverno e descobrem uma paixão em comum pelo canto.
+
+        Ao voltarem às aulas no East High School, eles surpreendem colegas e professores ao se inscreverem para o musical da 
+        escola, quebrando estereótipos e desafiando as expectativas de que cada grupo social deve se manter em seu "lugar". 
+        A atitude de Troy e Gabriella desperta conflitos com amigos e rivais, mas também inspira a escola inteira a repensar a 
+        importância de seguir seus verdadeiros talentos.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2006 <br/>
+        <img class="icones" src="Imagens/Icones/musical.png" alt="Icone de gênero do filme."> Gênero: Musical / Comédia / Romance <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Kenny Ortega <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Zac Efron, Vanessa Hudgens, Ashley Tisdale, Lucas Grabeel, Corbin Bleu, Monique Coleman <br/> 
+        </div>
+
+        <div id="HSM2" class="sinopse"> <span class="titulo"> High School Musical 2 - 2007 </span>
+        &nbsp;&nbsp; High School Musical 2 mostra Troy Bolton, Gabriella Montez e o restante do grupo dos Wildcats aproveitando 
+        as férias de verão. Eles conseguem empregos no luxuoso Clube de Campo Lava Springs, que pertence à família de Sharpay e 
+        Ryan Evans.
+
+        Enquanto Troy recebe atenção especial de Sharpay, que tenta usá-lo para se destacar no show de talentos do clube, 
+        Gabriella e os amigos começam a sentir que ele está se afastando do grupo. Entre conflitos, amizades colocadas à 
+        prova e novas responsabilidades, Troy precisa decidir se seguirá apenas oportunidades individuais ou se ficará fiel 
+        a seus valores e às pessoas que ama. 
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2007 <br/>
+        <img class="icones" src="Imagens/Icones/musical.png" alt="Icone de gênero do filme."> Gênero: Musical / Comédia / Romance <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Kenny Ortega <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Zac Efron, Vanessa Hudgens, Ashley Tisdale, Lucas Grabeel, Corbin Bleu, Monique Coleman <br/> 
+        </div>
+
+        <div id="HSM3" class="sinopse"> <span class="titulo"> High School Musical 3: Ano da Formatura - 2008 </span>
+        &nbsp;&nbsp; O último capítulo da trilogia acompanha Troy Bolton, Gabriella Montez e o restante dos Wildcats em seu 
+        último ano no East High School. Com a formatura se aproximando, cada um enfrenta a difícil escolha sobre o futuro: 
+        qual universidade seguir, quais sonhos perseguir e como lidar com a possibilidade da separação.
+
+        Para marcar essa fase, a turma decide preparar um grande musical de despedida, no qual expressam suas emoções sobre 
+        amizade, amores, incertezas e esperanças. Enquanto Troy lida com a pressão de escolher entre o basquete e a música - e 
+        entre a universidade esperada por todos e o que ele realmente deseja - Gabriella enfrenta a decisão de aceitar uma 
+        oportunidade acadêmica que pode afastá-la ainda mais.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2008 <br/>
+        <img class="icones" src="Imagens/Icones/musical.png" alt="Icone de gênero do filme."> Gênero: Musical / Comédia / Romance <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Kenny Ortega <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Zac Efron, Vanessa Hudgens, Ashley Tisdale, Lucas Grabeel, Corbin Bleu, Monique Coleman <br/> 
+        </div>
+
+        <div id="LB" class="sinopse"> <span class="titulo"> O Lobo de Wall Street - 2013 </span>
+        &nbsp;&nbsp; Baseado em fatos reais e dirigido por Martin Scorsese, o filme acompanha a ascensão e queda de Jordan 
+        Belfort (interpretado por Leonardo DiCaprio), um corretor da bolsa que, com grande ambição e carisma, constrói um 
+        império financeiro através de práticas ilegais de manipulação do mercado e fraude.
+
+        Com seu estilo extravagante, Jordan leva uma vida marcada por luxo, excessos, drogas e festas sem limites, 
+        tornando-se uma figura lendária em Wall Street. Ao lado de seus sócios, como Donnie Azoff (Jonah Hill), ele alcança 
+        fortuna e poder rapidamente, mas também atrai a atenção do FBI, que começa a investigar seus negócios.
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano: 2013 <br/>
+        <img class="icones" src="Imagens/Icones/comédia.png" alt="Icone de gênero do filme."> Gênero: Comédia / Drama / Crime <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: Martin Scorsese <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: Leonardo DiCaprio, Jonah Hill, Margot Robbie, Matthew McConaughey, Kyle Chandler, Rob Reiner, Jon Bernthal, Jon Favreau, Jean Dujardin <br/> 
+        </div>
+
+        <div id="HSM1" class="sinopse"> <span class="titulo">  </span>
+        &nbsp;&nbsp; 
+        <br/><br/>
+        <img class="icones" src="Imagens/Icones/lançamento.png" alt="Icone do ano de lançamento."> Ano:  <br/>
+        <img class="icones" src="Imagens/Icones/ação.png" alt="Icone de gênero do filme."> Gênero:  <br/>
+        <img class="icones" src="Imagens/Icones/direção.png" alt="Icone de diretor de filme."> Direção: <br/>
+        <img class="icones" src="Imagens/Icones/elenco.png" alt="Icone de elenco de filme."> Elenco: <br/> 
+        </div>
+
+    </div>
+
+    
+</body>
+</html>

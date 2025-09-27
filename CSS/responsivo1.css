@@ -1,0 +1,138 @@
+@media (max-width: 1527px) and (min-width: 300px) and (orientation: landscape) {
+
+    body {
+    background-image: url(../Imagens/fundo5.jpg);
+    background-size: 100% 100%;
+    }
+
+    #meuIframe {
+    position: fixed;   
+    top: 3vh;
+    left: 51vw;
+    width: 48vw;
+    height: 40vh; 
+    }
+    
+    #capas {
+    display: grid;
+    grid-template-columns: repeat(2, 23vw); /* largura igual à da imagem */
+    column-gap: 1.5vw; /* zero espaço horizontal */
+    row-gap: 2.5vh;    /* zero espaço vertical */
+    margin-top: -5vh;
+    margin-left: -10px;
+}
+
+    #capas img {
+    width: 23vw;   /* seu tamanho fixo */
+    height: 23vh;
+    display: block; /* remove espaço extra */
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+    #capas img:hover {
+    transform: scale(1.05);
+}
+
+    .sinopse {
+    position: fixed; 
+    top: 46vh;  
+    left: 51vw;
+    width: 45vw;
+    height: 40vh;
+    font-size: 4vh;
+    line-height: 30px;
+    }
+
+    .titulo {
+    font-size: 4vh;
+    }
+}
+
+@media (max-width: 1527px) and (min-width: 300px) and (orientation: portrait) {
+
+    /* Fundo da página */
+    body {
+        background-image: url(../Imagens/fundo4.jpg);
+        background-size: cover;
+        background-position: center;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Iframe centralizado no topo */
+    #meuIframe {
+        position: fixed;   
+        top: 2vh; 
+        left: 50%;
+        transform: translateX(-50%);
+        width: 95vw;
+        height: 25vh;
+        border: none;
+    }
+
+    /* Container de filmes com scroll */
+    #filmes {
+        width: 100vw;
+        height: 52vh;           /* altura fixa com scroll */
+        overflow-y: auto;
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: column;  /* organiza os grids de capas verticalmente */
+        align-items: center;     /* centraliza horizontalmente */
+        padding: 2vh 0;          /* pequeno espaço do topo e base */
+        margin-top: 47vh;        /* distância do iframe */
+        box-sizing: border-box;
+        margin-left: -10px;
+    }
+
+    /* Grid de capas */
+    #capas {
+        display: grid;
+        grid-template-columns: repeat(2, 45vw); /* duas colunas iguais */
+        column-gap: 8px;
+        row-gap: 8px;
+        width: 95%;            /* ocupa quase toda a largura do container */
+    }
+
+    /* Estilo das imagens */
+    #capas img {
+        width: 45vw;   /* ocupa toda a coluna do grid */
+        height: 13vh;  /* mantém proporção */
+        border-radius: 6px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+
+    #capas img:hover {
+        transform: scale(1.05);
+    }
+
+    /* Sinopse abaixo do iframe, centralizada */
+    .sinopse {
+        position: fixed;
+        top: 29vh;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 95vw;
+        height: 16vh;
+        font-size: 2vh;
+        line-height: 1.2em;
+        overflow-y: auto;  /* caso o texto seja grande */
+        background-color: rgba(0,0,0,0.4); /* opcional: fundo transparente */
+        color: #fff;
+        padding: 1vh;
+        box-sizing: border-box;
+        border-radius: 6px;
+    }
+
+    /* Título */
+    .titulo {
+        font-size: 2vh;
+        text-align: center;
+        margin: 0.5vh 0;
+    }
+
+}
